@@ -1,0 +1,38 @@
+/* 타이틀 */
+h1.title {
+    margin: 80px;
+    text-align: center;
+    /* color:#000000; */
+}
+
+/* 서브타이틀 */
+p.subTitle {
+    color:#B65A2E;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 2;
+    margin-top: 40px;
+}
+
+/* 각 문단의 시작(div) */
+div.paragraph {
+    color:#3E3426;
+}
+div.paragraph {
+    text-indent:0.7em;
+}
+
+/* 들여쓰기 */
+p.outdent{
+    text-indent:0em;
+}
+
+/* 내용 */
+p.conten1t {
+    color:#3E3426;
+}
+
+/* 인용구문 */
+.quote {
+    color:#7A8B3F;
+}
