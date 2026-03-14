@@ -1,8 +1,10 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
 import Header from "./Header";
 import Sidebar from "./Sidebar";
+
 import Ability from "./pages/Ability";
 import Skill from "./pages/Skill";
+import Eclipse from "./pages/Eclipse";
 
 export default function App() {
   // 웹 타이틀 변경
@@ -24,6 +26,7 @@ export default function App() {
                 <Route path="/" element={<Navigate to="ability" />} />
                 <Route path="ability" element={<Ability />} />
                 <Route path="skill" element={<Skill />} />
+                <Route path="eclipse" element={<Eclipse />} />
             </Routes>
         </main>
         </div>
