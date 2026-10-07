@@ -15,6 +15,9 @@ export default function Sidebar() {
         </dd>
         <dt className="open">스토리</dt>
         <dd>
+          <NavLink to="/lea/eclipse" className={({ isActive }) => (isActive ? "sel" : "")}>
+            이클립스
+          </NavLink>
           <a href="#">ESPER 보고서</a>
           <a href="#">관련문서</a>
         </dd>
@@ -22,6 +25,9 @@ export default function Sidebar() {
         <dd>
           <a href="#">콘텐츠</a>
           <a href="#">보이스</a>
+          <NavLink to="/lea/test" className={({ isActive }) => (isActive ? "sel" : "")}>
+            TEST
+          </NavLink>
         </dd>
       </dl>
     </section>
