@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/eclipse/static/css/main.10c05638.css",
-    "main.js": "/eclipse/static/js/main.bec342b2.js",
+    "main.css": "/eclipse/static/css/main.3b4de171.css",
+    "main.js": "/eclipse/static/js/main.677abfd4.js",
     "static/js/453.b3159858.chunk.js": "/eclipse/static/js/453.b3159858.chunk.js",
     "static/media/tetra.png": "/eclipse/static/media/tetra.f7016ff0549edc9aaa67.png",
     "static/media/tetra_bgm.png": "/eclipse/static/media/tetra_bgm.508a674c1d5150707182.png",
@@ -24,12 +24,12 @@
     "static/media/white.png": "/eclipse/static/media/white.21cda33bb6d702a95a1d.png",
     "static/media/icon_lea.png": "/eclipse/static/media/icon_lea.628342a3706901e373c1.png",
     "index.html": "/eclipse/index.html",
-    "main.10c05638.css.map": "/eclipse/static/css/main.10c05638.css.map",
-    "main.bec342b2.js.map": "/eclipse/static/js/main.bec342b2.js.map",
+    "main.3b4de171.css.map": "/eclipse/static/css/main.3b4de171.css.map",
+    "main.677abfd4.js.map": "/eclipse/static/js/main.677abfd4.js.map",
     "453.b3159858.chunk.js.map": "/eclipse/static/js/453.b3159858.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.10c05638.css",
-    "static/js/main.bec342b2.js"
+    "static/css/main.3b4de171.css",
+    "static/js/main.677abfd4.js"
   ]
 }
