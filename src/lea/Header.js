@@ -1,4 +1,5 @@
 import lea from '../img/character/eclipse/lea.png';
+import '../css/Header.css';
 
 export default function Header() {
     // <div className="char04">

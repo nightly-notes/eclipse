@@ -61,8 +61,8 @@ export default function Ability() {
       <div className="s1_3">
         <h3>특수능력</h3>
         <div className="s1_31">
-          <p><span><img src="https://resource.cyphers.co.kr/ui/img/character/special_skill/2.png" style={{margin:'19px'}} alt="무력화" /></span><em>무력화★☆</em></p>
-          <p><span><img src="https://resource.cyphers.co.kr/ui/img/character/special_skill/1.png" style={{margin:'19px'}} alt="방어" /></span><em>방어★</em></p>
+          <p><span><img src="https://resource.cyphers.co.kr/ui/img/character/special_skill/2.png" alt="무력화" /></span><em>무력화★☆</em></p>
+          <p><span><img src="https://resource.cyphers.co.kr/ui/img/character/special_skill/1.png" alt="방어" /></span><em>방어★</em></p>
           <p><span></span><em>-</em></p>
         </div>
       </div>
