@@ -1,0 +1,19 @@
+/* 공식 역할군 변경으로 인해 수정 (20261206) */
+.sub .s1_3 .s1_31 {
+    padding: 0 60px;
+    box-sizing: border-box;
+}
+
+.sub .s1_3 .s1_31 p {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex: 1;
+}
+
+.sub .s1_3 .s1_31 span {
+    background-color: #111;
+    display: inline-flex;
+}
