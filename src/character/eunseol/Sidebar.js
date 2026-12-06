@@ -29,15 +29,15 @@ export default function Sidebar() {
             관련문서
           </NavLink>
         </dd>
-        {/* <dt className="open">미디어</dt>
+        <dt className="open">미디어</dt>
         <dd>
           <NavLink to="/eunseol/content" className={({ isActive }) => (isActive ? "sel" : "")}>
             콘텐츠
           </NavLink>
-          <NavLink to="/eunseol/voice" className={({ isActive }) => (isActive ? "sel" : "")}>
+          {/* <NavLink to="/eunseol/voice" className={({ isActive }) => (isActive ? "sel" : "")}>
             보이스
-          </NavLink>
-        </dd> */}
+          </NavLink> */}
+        </dd>
       </dl>
     </section>
   );

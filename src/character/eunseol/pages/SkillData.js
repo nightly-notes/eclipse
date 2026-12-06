@@ -1,12 +1,12 @@
-import tetra01 from '../../../img/character/skill/tetra/01좌클릭.png';
-import tetra02 from '../../../img/character/skill/tetra/02우클릭.png';
-import tetra03 from '../../../img/character/skill/tetra/03쌍클릭.png';
-import tetra04 from '../../../img/character/skill/tetra/04시프트.png';
-import tetra05 from '../../../img/character/skill/tetra/05F.png';
-import tetra06 from '../../../img/character/skill/tetra/06스페.png';
-import tetra07 from '../../../img/character/skill/tetra/07휠업.png';
-import tetra08 from '../../../img/character/skill/tetra/08 궁극기1차.png';
-import tetra09 from '../../../img/character/skill/tetra/09 궁극기2차.png';
+import eunseol01 from '../../../img/character/skill/eunseol/01할퀴기.png';
+import eunseol02 from '../../../img/character/skill/eunseol/02강탈.png';
+import eunseol03 from '../../../img/character/skill/eunseol/03확인사살.png';
+import eunseol04 from '../../../img/character/skill/eunseol/04괴사.png';
+import eunseol05 from '../../../img/character/skill/eunseol/05파열.png';
+import eunseol06 from '../../../img/character/skill/eunseol/06급습.png';
+import eunseol07 from '../../../img/character/skill/eunseol/07가다듬기.png';
+import eunseol08 from '../../../img/character/skill/eunseol/08붕괴.png';
+import eunseol09 from '../../../img/character/skill/eunseol/09신체변형.png';
 
 /*
 key1 : L (좌클릭)
@@ -30,7 +30,7 @@ export const skills = [
     range: '??',
     type: "근거리",
     knockdown: "??",
-    img: tetra01,
+    img: eunseol01,
     detail: "최대 세 번 공격합니다. 세 번째 공격을 맞은 적은 다운됩니다.",
     tabs: {
       "슈퍼아머": [
@@ -77,7 +77,7 @@ export const skills = [
     range: '??',
     type: "근거리",
     knockdown: "??",
-    img: tetra02,
+    img: eunseol02,
     detail: "벽은 3초 동안 지속됩니다. 입자 벽에 맞은 적은 안으로 끌려옵니다.",
     tabs: {
       "슈퍼아머": [
@@ -122,7 +122,7 @@ export const skills = [
     range: '??',
     type: "근거리",
     knockdown: "??",
-    img: tetra04,
+    img: eunseol03,
     detail: "바닥에 주는 충격을 타고 입자가 솟아오릅니다. 다운 상태의 적은 1.3초 동안 속박 상태가 됩니다.",
     tabs: {
       "슈퍼아머": [
@@ -167,7 +167,7 @@ export const skills = [
     range: '??',
     type: "근거리",
     knockdown: "??",
-    img: tetra04,
+    img: eunseol04,
     detail: "바닥에 주는 충격을 타고 입자가 솟아오릅니다. 다운 상태의 적은 1.3초 동안 속박 상태가 됩니다.",
     tabs: {
       "슈퍼아머": [
@@ -212,7 +212,7 @@ export const skills = [
     range: '??',
     type: "근거리",
     knockdown: "??",
-    img: tetra05,
+    img: eunseol05,
     detail: "적을 만화경 속에 가두어 혼란을 준 후 진짜 자신의 모습이 나타납니다.",
     tabs: {
       "슈퍼아머": [
@@ -257,7 +257,7 @@ export const skills = [
     range: '??',
     type: "근거리",
     knockdown: "OFF",
-    img: tetra06,
+    img: eunseol06,
     detail: "자신의 주변으로 입자 벽을 만들어내 적을 밀어냅니다. 후방으로만 이동할 수 있으며, A, D키를 눌러 대각선으로 이동할 방향을 선택할 수 있습니다. 테트라에게 밀쳐지며 적군이 서로 부딪힌다면 테트라의 공격을 맞지 않은 적까지 함께 다운 상태가 됩니다.",
     tabs: {
       "슈퍼아머": [
@@ -302,7 +302,7 @@ export const skills = [
     range: "자신",
     type: "없음",
     knockdown: "OFF",
-    img: tetra07,
+    img: eunseol07,
     detail: "90초 동안 방어력이 +3% 증가합니다.",
     tabs: {
       "슈퍼아머": [
@@ -347,7 +347,7 @@ export const skills = [
     range: '??',
     type: "근거리",
     knockdown: "??",
-    img: tetra08,
+    img: eunseol08,
     detail: "테트라의 영역 안으로 진입되어 있는 적은 입자 공간의 중심으로 끌려옵니다. 방어력이 +50% 증가합니다.",
     tabs: {
       "슈퍼아머": [
@@ -395,7 +395,7 @@ export const skills = [
     range: '??',
     type: "근거리",
     knockdown: "??",
-    img: tetra09,
+    img: eunseol09,
     detail: "주변의 입자들을 모아 거대하고 견고한 조각들이 생성되어 회전합니다.",
     tabs: {
       "슈퍼아머": [

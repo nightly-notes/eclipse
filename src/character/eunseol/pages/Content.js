@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import bgm from '../../../img/character/bgm/tetra_bgm.png';
+import bgm from '../../../img/character/bgm/eunseol_bgm.png';
 
 export default function Content() {
   
@@ -35,16 +35,16 @@ return (
           <li>
             <a>play</a>
             <p>
-              <span>Theme of Tetra</span>
-              <i>작곡: ForA / 테트라 테마곡</i>
+              <span>Theme of Eunseol</span>
+              <i>작곡: 액캬 / 은설 테마곡</i>
             </p>
           </li>
         </ul>
 
-        <h3>곡 정보</h3>
+        {/* <h3>곡 정보</h3>
         <p className="txt_box">
           자신을 탐구하고 가치를 증명하는 것이 테트라의 목표입니다. 기하학적인 리듬패턴과 반복적인 리듬은 제오메트릭 스타일의 기본구성입니다. 단순하지 않은 박자와 리듬은 테트라의 능력을 더욱 빛나게 해줍니다.
-        </p>
+        </p> */}
 
         {/* <h3>작곡가 정보</h3>
         <p className="txt_box">
@@ -57,7 +57,7 @@ return (
         <h2>영상</h2>
         <ul>
           <li>
-            <h3>테마곡_테트라</h3>
+            <h3>테마곡_은설</h3>
             <p>
               <img
                 src={bgm}
@@ -97,7 +97,7 @@ return (
           <iframe
             width="1090"
             height="613"
-            src="https://www.youtube.com/embed/3jrJaBJ69aI"
+            src="https://www.youtube.com/embed/h6Pl0ctuXn8"
             title="YouTube video player"
             frameBorder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
