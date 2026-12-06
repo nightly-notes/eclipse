@@ -14,7 +14,7 @@ export default function Header() {
         </h1>
         <h2>연관 캐릭터</h2>
         <p className="lst_char">
-          <a href="https://cyphers.nexon.com/game/character/info/ludwig" target="_blank">
+          <a href="https://cyphers.nexon.com/game/character/info/helena" target="_blank">
             <img
               src="https://resource.cyphers.co.kr/ui/img/char/char57.png"
               onMouseEnter={(e) => (e.target.src = "https://resource.cyphers.co.kr/ui/img/char/char57_on.png")}
