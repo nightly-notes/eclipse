@@ -1,9 +1,10 @@
 import { HashRouter  as Router, Routes, Route, Navigate } from "react-router-dom";
 
 import MainApp from "main/MainApp";
-import LeaApp from "lea/LeaApp";
+import LeaApp from "character/lea/LeaApp";
 import TetraApp from "tetra/TetraApp";
 import BlackApp from "black/BlackApp";
+import EunseolApp from "character/eunseol/EunseolApp";
 
 export default function App() {
   return (
@@ -23,6 +24,9 @@ export default function App() {
         
         {/* /black 관련 하위 경로 */}
         <Route path="/black/*" element={<BlackApp />} />
+        
+        {/* /eunseol 관련 하위 경로 */}
+        <Route path="/eunseol/*" element={<EunseolApp />} />
       </Routes>
 
       <footer>
