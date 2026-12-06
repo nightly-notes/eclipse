@@ -10,13 +10,13 @@ export default function Ability() {
         <h3>캐릭터 타입</h3>
         <div className="st_bar s1_11">
           <p>근거리</p>
-          <p className="cnt cnt1"><i style={{left: `90%`}}>3</i></p>
+          <p className="cnt cnt1"><i style={{left: `10%`}}>3</i></p>
           <p>원거리</p>
         </div>
 
         <div className="st_bar s1_12">
           <p>대인</p>
-          <p className="cnt cnt2"><i style={{left: `80%`}}>2</i></p>
+          <p className="cnt cnt2"><i style={{left: `20%`}}>2</i></p>
           <p>공성</p>
         </div>
         
