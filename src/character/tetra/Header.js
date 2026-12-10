@@ -17,11 +17,21 @@ export default function Header() {
         <h2>연관 캐릭터</h2>
         <p className="lst_char">
           <a href="https://cyphers.nexon.com/game/character/info/ludwig" target="_blank">
-            <img src="https://resource.cyphers.co.kr/ui/img/char/char53.png" alt="루드빅" />
+            <img
+              src="https://resource.cyphers.co.kr/ui/img/char/char53.png"
+              onMouseEnter={(e) => (e.target.src = "https://resource.cyphers.co.kr/ui/img/char/char53_on.png")}
+              onMouseLeave={(e) => (e.target.src = "https://resource.cyphers.co.kr/ui/img/char/char53.png")}
+              alt="루드빅"
+            />
             <em>루드빅</em>
           </a>
           <a href="https://cyphers.nexon.com/game/character/info/lysander" target="_blank">
-            <img src="https://resource.cyphers.co.kr/ui/img/char/char52.png" alt="라이샌더" />
+            <img
+              src="https://resource.cyphers.co.kr/ui/img/char/char52.png"
+              onMouseEnter={(e) => (e.target.src = "https://resource.cyphers.co.kr/ui/img/char/char52_on.png")}
+              onMouseLeave={(e) => (e.target.src = "https://resource.cyphers.co.kr/ui/img/char/char52.png")}
+              alt="라이샌더"
+            />
             <em>라이샌더</em>
           </a>
           <a>
