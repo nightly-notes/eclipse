@@ -2,8 +2,8 @@ import { HashRouter  as Router, Routes, Route, Navigate } from "react-router-dom
 
 import MainApp from "main/MainApp";
 import LeaApp from "character/lea/LeaApp";
-import TetraApp from "tetra/TetraApp";
-import BlackApp from "black/BlackApp";
+import TetraApp from "character/tetra/TetraApp";
+import BlackApp from "character/black/BlackApp";
 import EunseolApp from "character/eunseol/EunseolApp";
 
 export default function App() {
