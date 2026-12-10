@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/eclipse/static/css/main.3b4de171.css",
-    "main.js": "/eclipse/static/js/main.00b7daf4.js",
+    "main.js": "/eclipse/static/js/main.4a7741ef.js",
     "static/js/453.b3159858.chunk.js": "/eclipse/static/js/453.b3159858.chunk.js",
     "static/media/tetra.png": "/eclipse/static/media/tetra.f7016ff0549edc9aaa67.png",
     "static/media/eunseol.png": "/eclipse/static/media/eunseol.ba19bf118b23f32f4cce.png",
@@ -33,15 +33,15 @@
     "static/media/eunseol_bgm.png": "/eclipse/static/media/eunseol_bgm.34de82d61c411310b78b.png",
     "static/media/icon_lea_on.png": "/eclipse/static/media/icon_lea_on.bfe1661abfb4660b6f4f.png",
     "static/media/background_epi.png": "/eclipse/static/media/background_epi.f1f15392fc1ce44ef149.png",
-    "static/media/white.png": "/eclipse/static/media/white.21cda33bb6d702a95a1d.png",
+    "static/media/white.png": "/eclipse/static/media/white.15517ee5f182db4b6b59.png",
     "static/media/icon_lea.png": "/eclipse/static/media/icon_lea.628342a3706901e373c1.png",
     "index.html": "/eclipse/index.html",
     "main.3b4de171.css.map": "/eclipse/static/css/main.3b4de171.css.map",
-    "main.00b7daf4.js.map": "/eclipse/static/js/main.00b7daf4.js.map",
+    "main.4a7741ef.js.map": "/eclipse/static/js/main.4a7741ef.js.map",
     "453.b3159858.chunk.js.map": "/eclipse/static/js/453.b3159858.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.3b4de171.css",
-    "static/js/main.00b7daf4.js"
+    "static/js/main.4a7741ef.js"
   ]
 }
