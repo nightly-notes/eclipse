@@ -9,7 +9,7 @@ export default function SkillBox({ skill }) {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <section className="s2 skill_box">
+    <section className="s2 skill_box" id={skill.name}>
       {/* 스킬 기본 정보 */}
       <h2 className="mb2">{skill.name}</h2>
       <p className="txt">{skill.description}</p>

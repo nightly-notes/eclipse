@@ -1,6 +1,7 @@
 import tetra01 from '../../../img/character/skill/tetra/01좌클릭.png';
 import tetra02 from '../../../img/character/skill/tetra/02우클릭.png';
 import tetra03 from '../../../img/character/skill/tetra/03쌍클릭.png';
+import tetra03_2 from '../../../img/character/skill/tetra/03쌍클릭2.png';
 import tetra04 from '../../../img/character/skill/tetra/04시프트.png';
 import tetra05 from '../../../img/character/skill/tetra/05F.png';
 import tetra06 from '../../../img/character/skill/tetra/06스페.png';
@@ -113,7 +114,52 @@ export const skills = [
     },
   },
   {
-    name: "마멸",
+    name: "시그마",
+    description: "적의 공격을 입자 형태로 흡수하여 받은 피해량만큼 자신을 보호하는 보호막을 생성합니다.",
+    class: "key3",
+    key: "마우스 양쪽클릭",
+    cooldown: 13.00,
+    rangeNm: "공격범위",
+    range: "자신",
+    type: "없음",
+    knockdown: "OFF",
+    img: tetra03,
+    detail: "차지 시간동안 피해량에 비례해서 체력이 늘어나고 공격력과 이동 속도가 증가합니다. 최대 차지 단계에서 체력이 최대 27% 공격력 +15%, 이동 속도 +8% 증가합니다.",
+    tabs: {
+      "슈퍼아머": [
+        { label: "종류", value: "원거리" },
+        { label: "방향", value: "전체" },
+        { label: "적용 시점", value: "스킬을 사용한 시점 부터" }
+      ],
+      "무적": [
+        { label: "종류", value: "전체" },
+        { label: "방향", value: "전체" },
+        { label: "적용 시점", value: "스킬을 사용한 시점 부터" }
+      ],
+      "잡기": {
+        "판정" : [
+            { label: "레벨", value: "없음" },
+            { label: "적용 시점", value: "없음" }
+        ],
+        "면역" : [
+            { label: "레벨", value: "없음" },
+            { label: "적용 시점", value: "없음" }
+        ]
+      },
+      "대미지": {
+        "계수" : [
+            { label: "대인", value: "없음" },
+            { label: "공성", value: "없음" },
+            { label: "몬스터", value: "없음" },
+        ],
+        "공식" : [
+            { label: "기본", value: "없음" },
+        ]
+      }
+    },
+  },
+  {
+    name: "스멕틱",
     description: "주변으로 무수한 입자가 튀어 적을 공격합니다.",
     class: "key3",
     key: "마우스 양쪽클릭",
@@ -122,7 +168,7 @@ export const skills = [
     range: 500,
     type: "근거리",
     knockdown: "OFF",
-    img: tetra03,
+    img: tetra03_2,
     detail: "테트라 주변으로 주변의 입자를 날카로운 형태로 변형시켜 주변을 공격합니다. 피격된 적은 다운됩니다.",
     tabs: {
       "슈퍼아머": [
