@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import bgm from '../../img/character/bgm/tetra_bgm.png';
+import bgm from '../../../img/character/bgm/tetra_bgm.png';
 
 export default function Content() {
   

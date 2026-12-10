@@ -1,6 +1,6 @@
-import tetra from '../img/character/eclipse/tetra.png';
-import white from '../img/character/etc/white.png';
-import '../css/Header.css';
+import tetra from '../../img/character/eclipse/tetra.png';
+import white from '../../img/character/etc/white.png';
+import '../../css/Header.css';
 
 export default function Header() {
     // <div className="char04">

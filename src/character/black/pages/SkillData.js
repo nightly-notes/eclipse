@@ -1,12 +1,12 @@
-import tetra01 from '../../img/character/skill/tetra/01좌클릭.png';
-import tetra02 from '../../img/character/skill/tetra/02우클릭.png';
-import tetra03 from '../../img/character/skill/tetra/03쌍클릭.png';
-import tetra04 from '../../img/character/skill/tetra/04시프트.png';
-import tetra05 from '../../img/character/skill/tetra/05F.png';
-import tetra06 from '../../img/character/skill/tetra/06스페.png';
-import tetra07 from '../../img/character/skill/tetra/07휠업.png';
-import tetra08 from '../../img/character/skill/tetra/08 궁극기1차.png';
-import tetra09 from '../../img/character/skill/tetra/09 궁극기2차.png';
+import tetra01 from '../../../img/character/skill/tetra/01좌클릭.png';
+import tetra02 from '../../../img/character/skill/tetra/02우클릭.png';
+import tetra03 from '../../../img/character/skill/tetra/03쌍클릭.png';
+import tetra04 from '../../../img/character/skill/tetra/04시프트.png';
+import tetra05 from '../../../img/character/skill/tetra/05F.png';
+import tetra06 from '../../../img/character/skill/tetra/06스페.png';
+import tetra07 from '../../../img/character/skill/tetra/07휠업.png';
+import tetra08 from '../../../img/character/skill/tetra/08 궁극기1차.png';
+import tetra09 from '../../../img/character/skill/tetra/09 궁극기2차.png';
 
 /*
 key1 : L (좌클릭)

@@ -1,4 +1,4 @@
-import position from '../../img/character/position/탱커.png';
+import position from '../../../img/character/position/탱커.png';
 
 export default function Ability() {
   return (
