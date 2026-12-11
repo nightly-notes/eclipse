@@ -166,7 +166,7 @@ export const skills = [
     cooldown: 11.00,
     rangeNm: "공격범위",
     range: 500,
-    type: "근거리",
+    type: "원거리",
     knockdown: "OFF",
     img: tetra03_2,
     detail: "테트라 주변으로 주변의 입자를 날카로운 형태로 변형시켜 주변을 공격합니다. 피격된 적은 다운됩니다.",
