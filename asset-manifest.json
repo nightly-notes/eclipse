@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/eclipse/static/css/main.3b4de171.css",
-    "main.js": "/eclipse/static/js/main.a414f19f.js",
+    "main.js": "/eclipse/static/js/main.b805e474.js",
     "static/js/453.b3159858.chunk.js": "/eclipse/static/js/453.b3159858.chunk.js",
     "static/media/tetra.png": "/eclipse/static/media/tetra.f7016ff0549edc9aaa67.png",
     "static/media/eunseol.png": "/eclipse/static/media/eunseol.ba19bf118b23f32f4cce.png",
@@ -37,11 +37,11 @@
     "static/media/icon_lea.png": "/eclipse/static/media/icon_lea.628342a3706901e373c1.png",
     "index.html": "/eclipse/index.html",
     "main.3b4de171.css.map": "/eclipse/static/css/main.3b4de171.css.map",
-    "main.a414f19f.js.map": "/eclipse/static/js/main.a414f19f.js.map",
+    "main.b805e474.js.map": "/eclipse/static/js/main.b805e474.js.map",
     "453.b3159858.chunk.js.map": "/eclipse/static/js/453.b3159858.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.3b4de171.css",
-    "static/js/main.a414f19f.js"
+    "static/js/main.b805e474.js"
   ]
 }
